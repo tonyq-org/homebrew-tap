@@ -1,13 +1,13 @@
 cask "better-agent-terminal" do
-  version "3.2.19"
+  version "3.2.20"
 
   on_arm do
-    sha256 "0b77337dea1aad88d8e93673e8d20c0c9e7b0d5501e2f6ed0730bec6622d57d2"
+    sha256 "8ab0931137fa1a30db3d9e505ea0c69ee2071c6d5b3aa49ebc2360e51fa8788d"
 
     url "https://github.com/tony1223/better-agent-terminal/releases/download/v#{version}/BetterAgentTerminal-#{version}-arm64.lightweight.dmg"
   end
   on_intel do
-    sha256 "5602c1e5c442d6a456cdc39d8b719d0a73512578a952ee0a9984ce091d9e623c"
+    sha256 "9362bbc633b819fcc6a950811939cb2a1b1dea548cabdad609ca3f4d1aec51a3"
 
     url "https://github.com/tony1223/better-agent-terminal/releases/download/v#{version}/BetterAgentTerminal-#{version}-x64.lightweight.dmg"
   end
