@@ -1,6 +1,6 @@
 cask "better-agent-terminal-pre" do
-  version "3.2.21-pre.2"
-  sha256 "d35e827353a8812a20ec830813182e0d758ed91f1ec29dfb848c6b5828f0c7ce"
+  version "3.2.21"
+  sha256 "6928394e75a19e78547b246553dfb386379803f58f405770af48f8463387dd78"
 
   url "https://github.com/tony1223/better-agent-terminal/releases/download/v#{version}/BetterAgentTerminal-#{version}-arm64.lightweight.dmg"
 
